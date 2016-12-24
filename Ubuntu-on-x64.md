@@ -1,4 +1,4 @@
-# Introduction
+# Introductions
 Basically a step by step guide to install [OpenHAB 1.8](http://www.openhab.org) on an Intel x86 machine using a few common bindings.
 
 The content is mostly copy & pasted from other parts of the wiki.
